@@ -1,0 +1,27 @@
+# Compiled Source #
+###################
+cartogram
+cartogram_generator/cartogram
+*.o
+
+# Generated Files #
+###################
+cartogram.gen
+area_error.dat
+cartogram_generator/.deps/
+configure
+Makefile.in
+Makefile
+config/
+m4/
+autom4te.cache/
+config.status
+config.log
+*.eps
+*.pdf
+
+# OS Generated Files #
+######################
+.DS_Store
+.DS_Store?
+._*

@@ -1,0 +1,10 @@
+x64/
+x86/
+obj/
+Relase/
+packages/
+node_modules/
+.vs/
+bin/
+Debug/
+non_essential_third_party_lib_resources/

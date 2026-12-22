@@ -1,0 +1,3 @@
+EXPORTS
+    free_PointArray3D @1
+    generate_cartogram @2
