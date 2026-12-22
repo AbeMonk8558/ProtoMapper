@@ -1,0 +1,21 @@
+What unique aspects of a map break the generator (during the "integrations" phase, 
+these lead to repeats of different but obscenely long sequences OR repeats of short, equivalent sequences)?
+
+- These are known to sometimes work, depending on the data fed to the generator (the theory is that
+  enclaves must have smaller data values than their surrounding territories):
+    -- Enclaves
+    -- Double enclaves (obviously)
+
+- These have never worked, regardless of the data:
+    -- Line territories with no inner space
+
+
+What unique aspects don't break the generator?
+
+- Territories that have no volume but are JUST DOTS (a single point) rather than a line 
+    -- It seems as if these territories are REMOVED before generation (for instance, the n_reg variable doesn't count these)
+
+
+FOR TESTING:
+
+- In enclaveTerritory.json, the enclave is the 3rd territory; the 4th territory contains the enclave

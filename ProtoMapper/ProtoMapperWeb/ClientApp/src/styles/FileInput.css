@@ -1,0 +1,12 @@
+.file-input-container {
+    display: flex;
+    align-items: center;
+    padding: 7px;
+
+    border: 2px solid var(--logoColor);
+    border-radius: var(--defaultBorderRadius);
+}
+
+.file-input-container label {
+    margin-right: 7px;
+}

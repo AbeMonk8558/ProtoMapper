@@ -1,0 +1,1 @@
+rsync --recursive --exclude="*.so" . /mnt/c/Users/alexa/Desktop/

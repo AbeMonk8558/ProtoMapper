@@ -1,0 +1,21 @@
+<!DOCTYPE svg>
+
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+    <style>
+        * {
+            stroke: var(--logoColor);
+            fill: white;
+            stroke-width: 25px;
+
+            border-radius: 2px;
+        }
+
+        .border {
+            stroke-width: 50px;
+        }
+    </style>
+
+    <path class="border" d="m50 5 400 0 a45 45 0 0 1 45 45 l0 400 a45 45 0 0 1 -45 45 l-400 0 a45 45 0 0 1 -45 -45 l0 -400 a45 45 0 0 1 45 -45 z" />
+    <circle cx="250" cy="250" r="75" />
+    <path d="m250 250 0 150 -150 0 z l0 -150 150 0 z l150 0 0 150 z l-150 0 0 -150 z" />
+</svg>

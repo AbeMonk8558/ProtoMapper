@@ -1,0 +1,4 @@
+EXPORTS
+    test_func_access_ptr @1
+    test_func_add @2
+    test_func_ptr @3
