@@ -12,14 +12,16 @@ features.
 I actually had a slideshow detailing this pretty well when I presented it in front of my engineering class back in 2022 or 23, but unfortunately that data was lost after my high school Google
 account got deleted. Another lesson learned. Here is the rough design pipeline though, reformulated by ingesting this repo into Gemini and working with it to 
 refresh my memory. All explanations were reviewed and edited by me and the diagram was generated with Gemini.
-
+![ProtoMapper pipeline diagram](<Assets/Design Pipeline (Gemini Generated).jpeg>)
 - First a raster image was uploaded from the front-end to the server
 - The image was converted into an OpenCV readable format and converted to grayscale
 - Image was run through a Gaussian blur with a 5x5 kernel
 - Image was run through a Canny edge-detection algorithm to find the edges where brightness changes rapidly
 - Image was run through a morphological closing operation that welds together adjacent lines in case a single boundary is counted twice (e.g. if the lines seperating territories in the image are thicker and so both sides are counted seperately by Canny)
 - Image is run through a Zhang Suen line thinning algorithm that things out lines greater than a pixel thick
-- Contours from the resulting OpenCV Mat are extracted into vector representations that are then constructed into an SVG file format to be displayed in browser
+- Contours from the resulting OpenCV Mat are extracted into vector representations
+- To deal with territories surrounding enclaves (and that thus have two unconnected contours), child contours (those fully inside others) are grouped with parent contours
+- Contours are converted into an SVG file format to be displayed in browser
 
 Architecture: ASP.NET API backend interfacing with C++/CLI OpenCV code. React-based front-end.
 
