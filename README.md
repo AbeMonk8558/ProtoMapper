@@ -21,6 +21,8 @@ refresh my memory. All explanations were reviewed and edited by me and the diagr
 - Image is run through a Zhang Suen line thinning algorithm that things out lines greater than a pixel thick
 - Contours from the resulting OpenCV Mat are extracted into vector representations that are then constructed into an SVG file format to be displayed in browser
 
+Architecture: ASP.NET API backend interfacing with C++/CLI OpenCV code. React-based front-end.
+
 ## Working Build Features
 Here are all the features that functioned when the build was at its prime:
 
